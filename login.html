@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - CoinChangePro</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="auth-page">
+  <div class="auth-page-wrapper">
+    <div class="auth-sidebar">
+      <div class="auth-brand">
+        <h1>💰 CoinChangePro</h1>
+        <p>Smart Currency Distribution System</p>
+      </div>
+      <div class="auth-illustration">
+        <div class="auth-feature">
+          <span class="auth-icon">⚡</span>
+          <p>Lightning Fast Calculations</p>
+        </div>
+        <div class="auth-feature">
+          <span class="auth-icon">🎯</span>
+          <p>Optimal Results Guaranteed</p>
+        </div>
+        <div class="auth-feature">
+          <span class="auth-icon">📱</span>
+          <p>Works on All Devices</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-main">
+      <div class="auth-box">
+        <div class="auth-box-header">
+          <h2>Welcome Back</h2>
+          <p>Login to access your account</p>
+        </div>
+
+        <form class="auth-form" onsubmit="handleLogin(event)">
+          <div class="form-group">
+            <label for="loginIdentifier">Email or Mobile Number</label>
+            <input 
+              type="text" 
+              id="loginIdentifier" 
+              placeholder="Enter email or 10-digit mobile number" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input 
+              type="password" 
+              id="loginPassword" 
+              placeholder="Enter your password" 
+              required
+            >
+          </div>
+
+          <button type="submit" class="btn-submit">Login</button>
+        </form>
+
+        <div class="auth-footer">
+          <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+          <p><a href="landing.html" class="back-link">← Back to Home</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

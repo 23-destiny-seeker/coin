@@ -1,0 +1,53 @@
+<!-- dp.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DP Coin Change</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+    <h1>Dynamic Programming Demo</h1>
+    <nav>
+      <a href="index.html">Introduction</a>
+      <a href="greedy.html">Greedy Algorithm</a>
+      <a href="dp.html">DP Approach</a>
+    </nav>
+    <section>
+      <h2>Enter Amount</h2>
+      <input type="number" id="dpamount" value="93">
+      <button onclick="calculateDP()">Calculate (DP)</button>
+      <p id="dpresult"></p>
+
+      <div class="control-panel">
+        <label><input type="checkbox" id="crazyToggle"> Crazy Mode</label>
+        <label>Intensity: <input type="range" id="intensityRange" min="1" max="10" value="5"></label>
+        <button id="randomizeBtn">Randomize Theme</button>
+      </div>
+      <h3 style="text-align: center;font-size: larger;">: Comparison Table :</h3>
+      <table style="border-collapse: separate;border-spacing: 20px;text-align: center;">
+        <tr><th>Approach</th><th>Use Case</th><th>Pros</th><th>Cons</th></tr>
+        <tr><td>Greedy</td><td>Canonical Denominations</td><td>Fast, Simple</td><td>Fails for non-canonical</td></tr>
+        <tr><td>DP</td><td>Any Denominations</td><td>Always Finds Minimum</td><td>Slower, More Complex</td></tr>
+      </table>
+      <h3 style="text-align: center;">: DP Algorithm Code :</h3>
+      <pre style="text-align: center;">
+function dpCoinChange(amount, denominations) {
+  let dp = Array(amount + 1).fill(Infinity);
+  dp[0] = 0;
+  for(let coin of denominations) {
+    for(let i = coin; i <= amount; i++) {
+      dp[i] = Math.min(dp[i], dp[i - coin] + 1);
+    }
+  }
+  return dp[amount] !== Infinity ? dp[amount] : -1;
+}
+      </pre>
+    </section>
+    <footer>
+      <small>&copy; 2025 CoinChangePro | Dynamic Programming Demo</small>
+    </footer>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

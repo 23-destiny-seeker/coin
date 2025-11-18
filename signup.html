@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up - CoinChangePro</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="auth-page">
+  <div class="auth-page-wrapper">
+    <div class="auth-sidebar">
+      <div class="auth-brand">
+        <h1>💰 CoinChangePro</h1>
+        <p>Smart Currency Distribution System</p>
+      </div>
+      <div class="auth-illustration">
+        <div class="auth-feature">
+          <span class="auth-icon">⚡</span>
+          <p>Lightning Fast Calculations</p>
+        </div>
+        <div class="auth-feature">
+          <span class="auth-icon">🎯</span>
+          <p>Optimal Results Guaranteed</p>
+        </div>
+        <div class="auth-feature">
+          <span class="auth-icon">📱</span>
+          <p>Works on All Devices</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-main">
+      <div class="auth-box">
+        <div class="auth-box-header">
+          <h2>Create Account</h2>
+          <p>Sign up to get started</p>
+        </div>
+
+        <form class="auth-form" onsubmit="handleSignup(event)">
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <input 
+              type="text" 
+              id="signupName" 
+              placeholder="Enter your full name" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="signupIdentifier">Email or Mobile Number</label>
+            <input 
+              type="text" 
+              id="signupIdentifier" 
+              placeholder="Enter email or 10-digit mobile number" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input 
+              type="password" 
+              id="signupPassword" 
+              placeholder="Create password (minimum 6 characters)" 
+              required
+              minlength="6"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="signupConfirmPassword">Confirm Password</label>
+            <input 
+              type="password" 
+              id="signupConfirmPassword" 
+              placeholder="Re-enter your password" 
+              required
+              minlength="6"
+            >
+          </div>
+
+          <button type="submit" class="btn-submit">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+          <p>Already have an account? <a href="login.html">Login</a></p>
+          <p><a href="landing.html" class="back-link">← Back to Home</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
